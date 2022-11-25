@@ -1,4 +1,4 @@
-# Wiki Projeto Sistema Judocas
+** Wiki Projeto Sistema Judocas**
 
 Nesta wiki é apresentada toda a documentação corrigida do Sistema Judocas.
 
