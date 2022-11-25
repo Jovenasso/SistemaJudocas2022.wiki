@@ -18,4 +18,9 @@ Nesta wiki é apresentada toda a documentação corrigida do Sistema Judocas.
 
 [Diagrama de Domínio](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Diagrama-de-Domínio)
 
+## Documentação Adicionada
+
+[Testes de Casos de Uso](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Testes de Casos de Uso)
+
+
 
