@@ -12,7 +12,7 @@ Nesta wiki é apresentada toda a documentação corrigida do Sistema Judocas.
 
 ## Documentação Corrigida
 
-[Diagrama de Casos de Uso](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Diagrama-e-Formul%C3%A1rios-de-Casos-de-Uso)
+[Diagrama e formulário de Casos de Uso](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Diagrama-e-Formul%C3%A1rios-de-Casos-de-Uso)
 
 [Especificação](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Especificações)
 
