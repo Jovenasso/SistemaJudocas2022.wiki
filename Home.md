@@ -4,17 +4,11 @@ Nesta wiki é apresentada toda a documentação corrigida do Sistema Judocas.
 
 ## Integrantes
 
-[Bruno Jovenasso](https://github.com/Jovenasso)
+[Bruno Jovenasso](https://github.com/Jovenasso)   │   R.A. 22.119.020-0
 
-R.A. 22.119.020-0
+[Vanessa Favorito](https://github.com/vafavorito)   │   R.A. 22.119.063-0
 
-[Vanessa Favorito](https://github.com/vafavorito)
-
-R.A. 22.119.063-0
-
-[Erik Fernando](https://github.com/Erikfernandoms)
-
-R.A. 22.119.074-7
+[Erik Fernando](https://github.com/Erikfernandoms)   │   R.A. 22.119.074-7
 
 ## Documentação Corrigida
 
