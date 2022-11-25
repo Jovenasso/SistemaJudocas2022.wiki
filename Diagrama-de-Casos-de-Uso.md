@@ -18,7 +18,7 @@
 ![Formulário 3 - Casos de Uso](https://github.com/Jovenasso/SistemaJudocas2022/blob/master/Arquivos%20Projeto%202022/Novos%20Diagramas/E3%20-%20Apagar%20Aluno.png)
 
 ### E04 - Buscar Aluno
-![Formulário 4 - Casos de Uso](https://github.com/Jovenasso/SistemaJudocas2022/blob/master/Arquivos%20Projeto%202022/Novos%20Diagramas/E4%20-%20Buscar%20Aluno.png
+![Formulário 4 - Casos de Uso](https://github.com/Jovenasso/SistemaJudocas2022/blob/master/Arquivos%20Projeto%202022/Novos%20Diagramas/E4%20-%20Buscar%20Aluno.png)
 
 ### E05 - Adicionar Professor
 ![Formulário 5 - Casos de Uso](https://github.com/Jovenasso/SistemaJudocas2022/blob/master/Arquivos%20Projeto%202022/Novos%20Diagramas/E5%20-%20Adicionar%20Professor.png)
