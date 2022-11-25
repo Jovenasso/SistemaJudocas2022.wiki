@@ -20,7 +20,7 @@ Nesta wiki é apresentada toda a documentação corrigida do Sistema Judocas.
 
 ## Documentação Adicionada
 
-[Testes de Casos de Uso](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Testes de Casos de Uso)
+[Testes de Casos de Uso](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Testes-de-Casos-de-Uso)
 
 
 
