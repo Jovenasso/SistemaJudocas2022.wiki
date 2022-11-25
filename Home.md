@@ -17,6 +17,7 @@ Nesta wiki é apresentada toda a documentação corrigida do Sistema Judocas.
 [Especificação](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Especificações)
 
 [Diagrama de Domínio](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Diagrama-de-Domínio)
+
 [Especificação de requisitos](https://github.com/Jovenasso/SistemaJudocas2022/wiki/Especifica%C3%A7%C3%B5es-de-Requisitos)
 
 ## Documentação Adicionada
